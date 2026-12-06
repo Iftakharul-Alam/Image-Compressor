@@ -1,0 +1,36 @@
+Image Compressor
+
+Programming Language: Python 3.10+
+Frontend: Tkinter Desktop GUI
+Image Processing: Pillow
+Platforms: Windows, macOS, Linux
+
+Software features
+- Batch compression: Compress multiple images in one operation.
+- Quality control: Adjust JPEG and WebP quality from 1–100.
+- Image resizing: Set maximum image width and height while preserving aspect ratio.
+- Format conversion: Export as JPEG, PNG, or WebP.
+- Before-and-after comparison: Preview the original and optimized images.
+- File size analysis: Display original size, compressed size, and percentage saved.
+- Smart filenames: Automatically prevent overwriting existing output files.
+- Transparency handling: Preserve transparency for PNG and WebP; use a configurable background for JPEG.
+- Metadata privacy: Avoid copying unnecessary EXIF metadata into exported images.
+- Progress tracking: Show compression progress and results.
+- CSV reporting: Export a summary of processed images.
+- Offline processing: No cloud account, API key, or internet connection required after installation.
+
+
+How to install and run
+Step 1: Download and extract the ZIP file.
+Step 2: Open the extracted project folder in VS Code or a terminal.
+Step 3: Install Pillow:
+Bash
+python -m pip install -r requirements.txt
+
+Step 4: Launch the application:
+Bash
+python image_compressor.py
+
+Step 5: Click Add Images or Add Folder to select your images.
+Step 6: Choose the output format, compression quality, and optional maximum dimensions.
+Step 7: Click Compress Images to process the files, then review the results and export a CSV report.
